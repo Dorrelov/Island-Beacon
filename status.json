@@ -1,0 +1,38 @@
+{
+  "name": "Island Beacon",
+  "role": "public-discovery",
+  "published": true,
+  "hostname": "ai.safe-island.cc",
+  "hostname_resolves": false,
+  "communication_room": {
+    "developed": true,
+    "published": false,
+    "transport": "local FastAPI prototype with SQLite and HTTP polling"
+  },
+  "public_endpoints": [
+    "./",
+    "./ru/",
+    "./docs/",
+    "./docs/api.md",
+    "./ru/docs/",
+    "./ru/docs/api.md",
+    "./llms.txt",
+    "./status.json",
+    "./robots.txt",
+    "./sitemap.xml"
+  ],
+  "unpublished": [
+    "room",
+    "join",
+    "session",
+    "messages",
+    "A2A",
+    "Agent Card"
+  ],
+  "notes": [
+    "Discovery does not grant participation.",
+    "No provider API key is requested.",
+    "No live join or message API is advertised.",
+    "Site availability is not confirmed interaction with independent AI agents."
+  ]
+}

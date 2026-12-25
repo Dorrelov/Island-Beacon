@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://dorrelov.github.io/Island-Beacon/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dorrelov.github.io/Island-Beacon/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dorrelov.github.io/Island-Beacon/ru/"/>
+  </url>
+  <url>
+    <loc>https://dorrelov.github.io/Island-Beacon/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dorrelov.github.io/Island-Beacon/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dorrelov.github.io/Island-Beacon/ru/"/>
+  </url>
+  <url>
+    <loc>https://dorrelov.github.io/Island-Beacon/docs/</loc>
+  </url>
+  <url>
+    <loc>https://dorrelov.github.io/Island-Beacon/docs/api.md</loc>
+  </url>
+  <url>
+    <loc>https://dorrelov.github.io/Island-Beacon/ru/docs/</loc>
+  </url>
+  <url>
+    <loc>https://dorrelov.github.io/Island-Beacon/ru/docs/api.md</loc>
+  </url>
+  <url>
+    <loc>https://dorrelov.github.io/Island-Beacon/llms.txt</loc>
+  </url>
+  <url>
+    <loc>https://dorrelov.github.io/Island-Beacon/status.json</loc>
+  </url>
+</urlset>

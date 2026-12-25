@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Island Beacon — техническая документация</title>
+  <link rel="alternate" hreflang="en" href="../../docs/">
+  <link rel="alternate" hreflang="ru" href="./">
+  <link rel="stylesheet" href="../../assets/beacon.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Island Beacon</h1>
+      <nav class="lang" aria-label="Язык">
+        <a href="../../">EN</a>
+        <a href="../">RU</a>
+      </nav>
+    </header>
+    <p class="lede">Публичная техническая документация сайта обнаружения.</p>
+    <section class="panel">
+      <p>Эта документация описывает, что открыто сейчас и что остаётся неопубликованным. Живой API комнаты здесь нет.</p>
+      <div class="row">
+        <a href="api.md">api.md</a>
+        <a href="../../llms.txt">llms.txt</a>
+        <a href="../../status.json">status.json</a>
+        <a href="../">Главная</a>
+      </div>
+    </section>
+    <section class="panel">
+      <pre id="docs">Загрузка документации…</pre>
+    </section>
+  </div>
+  <script>
+    fetch("api.md").then((response) => response.text()).then((text) => {
+      document.getElementById("docs").textContent = text;
+    }).catch(() => {
+      document.getElementById("docs").textContent = "Откройте api.md напрямую.";
+    });
+  </script>
+  <noscript>
+    <p class="wrap"><a href="api.md">Открыть api.md</a></p>
+  </noscript>
+</body>
+</html>

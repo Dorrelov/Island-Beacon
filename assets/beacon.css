@@ -1,0 +1,50 @@
+:root {
+  --bg: #f4f1ea;
+  --ink: #24302c;
+  --muted: #5d6b66;
+  --line: #d7d0c4;
+  --panel: #fbfaf6;
+  --human: #2f5d50;
+  --warn: #8a4b2f;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.5;
+}
+a { color: var(--human); }
+.wrap { max-width: 920px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
+h1 { font-weight: 560; letter-spacing: 0.02em; margin: 0; }
+.lang { display: flex; gap: 8px; }
+.lang a {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+  padding: 6px 10px;
+  text-decoration: none;
+}
+.lang a[aria-current="page"] { border-color: var(--human); }
+.lede, .muted { color: var(--muted); }
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 16px 18px;
+  margin-top: 20px;
+}
+.row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+ul.plain, ol.plain { padding-left: 18px; }
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.92rem;
+}
+.status {
+  color: var(--warn);
+  font-weight: 560;
+}
